@@ -1,0 +1,42 @@
+name: signals-bot
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:        # lets you press "Run workflow" manually to test
+
+permissions:
+  contents: write           # needed to save state.json / signals.json
+
+concurrency:
+  group: signals-bot        # never run two at once
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run bot once
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python run_once.py
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "signals-bot"
+          git config user.email "signals-bot@users.noreply.github.com"
+          git add state.json signals.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "bot state"
+            git pull --rebase -q || true
+            git push
+          fi
