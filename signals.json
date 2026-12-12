@@ -262,5 +262,181 @@
   "tp1": 47487.08,
   "tp2": 47538.92,
   "tp3": 47590.76
+ },
+ {
+  "time_ist": "2026-12-12 12:20",
+  "symbol": "BTCUSDT",
+  "interval": "1m",
+  "dir": "LONG",
+  "entry": 47546.91,
+  "stop": 47530.0,
+  "tp1": 47563.82,
+  "tp2": 47580.73,
+  "tp3": 47597.64
+ },
+ {
+  "time_ist": "2026-12-12 13:37",
+  "symbol": "BTCUSDT",
+  "interval": "1m",
+  "dir": "LONG",
+  "entry": 47519.66,
+  "stop": 47458.01,
+  "tp1": 47581.31,
+  "tp2": 47642.96,
+  "tp3": 47704.61
+ },
+ {
+  "time_ist": "2026-12-12 10:45",
+  "symbol": "BTCUSDT",
+  "interval": "3m",
+  "dir": "SHORT",
+  "entry": 47552.33,
+  "stop": 47743.37,
+  "tp1": 47361.29,
+  "tp2": 47170.25,
+  "tp3": 46979.21
+ },
+ {
+  "time_ist": "2026-12-12 12:21",
+  "symbol": "BTCUSDT",
+  "interval": "3m",
+  "dir": "LONG",
+  "entry": 47520.24,
+  "stop": 47447.72,
+  "tp1": 47592.76,
+  "tp2": 47665.28,
+  "tp3": 47737.8
+ },
+ {
+  "time_ist": "2026-12-12 13:54",
+  "symbol": "BTCUSDT",
+  "interval": "3m",
+  "dir": "LONG",
+  "entry": 47527.31,
+  "stop": 47387.67,
+  "tp1": 47666.95,
+  "tp2": 47806.59,
+  "tp3": 47946.23
+ },
+ {
+  "time_ist": "2026-12-12 12:45",
+  "symbol": "BTCUSDT",
+  "interval": "5m",
+  "dir": "LONG",
+  "entry": 47624.5,
+  "stop": 47447.72,
+  "tp1": 47801.28,
+  "tp2": 47978.06,
+  "tp3": 48154.84
+ },
+ {
+  "time_ist": "2026-12-12 13:15",
+  "symbol": "BTCUSDT",
+  "interval": "5m",
+  "dir": "SHORT",
+  "entry": 47621.16,
+  "stop": 47791.72,
+  "tp1": 47450.6,
+  "tp2": 47280.04,
+  "tp3": 47109.48
+ },
+ {
+  "time_ist": "2026-12-12 14:20",
+  "symbol": "BTCUSDT",
+  "interval": "5m",
+  "dir": "LONG",
+  "entry": 47532.76,
+  "stop": 47387.67,
+  "tp1": 47677.85,
+  "tp2": 47822.94,
+  "tp3": 47968.03
+ },
+ {
+  "time_ist": "2026-12-12 11:51",
+  "symbol": "ETHUSDT",
+  "interval": "1m",
+  "dir": "LONG",
+  "entry": 1458.36,
+  "stop": 1457.46,
+  "tp1": 1459.26,
+  "tp2": 1460.16,
+  "tp3": 1461.06
+ },
+ {
+  "time_ist": "2026-12-12 12:42",
+  "symbol": "ETHUSDT",
+  "interval": "1m",
+  "dir": "LONG",
+  "entry": 1462.17,
+  "stop": 1461.09,
+  "tp1": 1463.25,
+  "tp2": 1464.33,
+  "tp3": 1465.41
+ },
+ {
+  "time_ist": "2026-12-12 13:00",
+  "symbol": "ETHUSDT",
+  "interval": "1m",
+  "dir": "SHORT",
+  "entry": 1463.96,
+  "stop": 1466.32,
+  "tp1": 1461.6,
+  "tp2": 1459.24,
+  "tp3": 1456.88
+ },
+ {
+  "time_ist": "2026-12-12 13:37",
+  "symbol": "ETHUSDT",
+  "interval": "1m",
+  "dir": "LONG",
+  "entry": 1460.23,
+  "stop": 1458.16,
+  "tp1": 1462.3,
+  "tp2": 1464.37,
+  "tp3": 1466.44
+ },
+ {
+  "time_ist": "2026-12-12 12:12",
+  "symbol": "ETHUSDT",
+  "interval": "3m",
+  "dir": "LONG",
+  "entry": 1460.22,
+  "stop": 1456.53,
+  "tp1": 1463.91,
+  "tp2": 1467.6,
+  "tp3": 1471.29
+ },
+ {
+  "time_ist": "2026-12-12 13:48",
+  "symbol": "ETHUSDT",
+  "interval": "3m",
+  "dir": "LONG",
+  "entry": 1459.42,
+  "stop": 1458.1,
+  "tp1": 1460.74,
+  "tp2": 1462.06,
+  "tp3": 1463.38
+ },
+ {
+  "time_ist": "2026-12-12 13:15",
+  "symbol": "ETHUSDT",
+  "interval": "5m",
+  "dir": "SHORT",
+  "entry": 1461.77,
+  "stop": 1466.32,
+  "tp1": 1457.22,
+  "tp2": 1452.67,
+  "tp3": 1448.12
+ },
+ {
+  "time_ist": "2026-12-12 13:30",
+  "symbol": "PAXGUSDT",
+  "interval": "15m",
+  "dir": "SHORT",
+  "entry": 3707.74,
+  "stop": 3711.08,
+  "tp1": 3704.4,
+  "tp2": 3701.06,
+  "tp3": 3697.72
  }
 ]
